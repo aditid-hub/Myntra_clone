@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #282c3f;
+}
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo img {
+    display: block;
+    width: 53px;
+    height: 36px;
+}
+
+#nav-links {
+    display: flex;
+    gap: 26px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+#nav-links a {
+    color: #282c3f;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    padding: 10px 0;
+}
+
+#nav-links a:hover {
+    color: #ff3f6c;
+}
+
+.search-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-container {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 12px 16px 12px 44px;
+    border: 1px solid #d6d7db;
+    border-radius: 0px;
+    font-size: 14px;
+    color: #282c3f;
+    background-color: #ffffff;
+    outline: none;
+    background-color: rgb(231, 227, 227)
+}
+
+.search-container input:focus {
+    border-color: #ff3f6c;
+    box-shadow: 0 0 0 4px rgba(255, 63, 108, 0.12);
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8f95a3;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+#icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #4f5566;
+    font-size: 18px;
+}
+
+#icons i:hover {
+    color: #ff3f6c;
+    cursor: pointer;
+}
+
+@media (max-width: 960px) {
+    #header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        margin-top: 14px;
+    }
+
+    .search-wrapper {
+        order: 2;
+        width: 100%;
+        margin-top: 14px;
+    }
+
+    #icons {
+        order: 4;
+        width: 100%;
+        justify-content: center;
+        margin-top: 14px;
+    }
+}
+.hero-image {
+    width: 100%;
+    height: auto;
+    margin-top: 24px;
+    border-radius: 8px;
+}
+.hero-image :hover{
+    color: grey;
+    cursor: pointer;
+}
